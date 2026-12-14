@@ -1,0 +1,151 @@
+[
+{
+  "model": "polls.question",
+  "pk": 1,
+  "fields": {
+    "question_text": "¿Cual es tu equipo favorito?",
+    "pub_date": "2026-12-14T20:35:50Z"
+  }
+},
+{
+  "model": "polls.question",
+  "pk": 2,
+  "fields": {
+    "question_text": "¿Qué género eres?",
+    "pub_date": "2026-12-14T20:39:07Z"
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 1,
+  "fields": {
+    "question": 1,
+    "choice_text": "Real Madrid",
+    "votes": 0
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 2,
+  "fields": {
+    "question": 1,
+    "choice_text": "FC Barcelona",
+    "votes": 0
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 3,
+  "fields": {
+    "question": 1,
+    "choice_text": "Real Betis",
+    "votes": 0
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 4,
+  "fields": {
+    "question": 2,
+    "choice_text": "Masculino",
+    "votes": 0
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 5,
+  "fields": {
+    "question": 2,
+    "choice_text": "Femenino",
+    "votes": 0
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 6,
+  "fields": {
+    "question": 2,
+    "choice_text": "No sé",
+    "votes": 0
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$xYPl8q7qQZFMvPcvy0rKZ1$2pWkyzkfGoAZOJauSJyIVEHWf4BhSDt+ej8YBk0Bw9c=",
+    "last_login": "2026-12-14T20:34:06.512Z",
+    "is_superuser": true,
+    "username": "sergio",
+    "first_name": "",
+    "last_name": "",
+    "email": "sergiomesamejias@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-14T20:28:59.890Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "k7jh9npkjrdeauw663v6omcyt1nb5n08",
+  "fields": {
+    "session_data": ".eJxVjEsOwjAMBe-SNYqSuE1dluw5Q2XHDi2gROpnhbg7VOoCtm9m3ssMtK3jsC06D5OYs_Hm9LsxpYeWHcidyq3aVMs6T2x3xR50sdcq-rwc7t_BSMv4rbFtWRgy5JQSdBii-KbTnmIO0IGqeKCQ0SF6igAamF3AHkEbdhHN-wPtrTep:1xdCkI:ZMNZWAEqwfGjjMZIRFM2BpN6tmONkAcIKQ9sDm6oNM4",
+    "expire_date": "2026-12-28T20:34:06.517Z"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-12-14T20:36:00.880Z",
+    "user": [
+      "sergio"
+    ],
+    "content_type": [
+      "polls",
+      "question"
+    ],
+    "object_id": "1",
+    "object_repr": "¿Cual es tu equipo favorito?",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"choice\", \"object\": \"Real Madrid\"}}, {\"added\": {\"name\": \"choice\", \"object\": \"FC Barcelona\"}}, {\"added\": {\"name\": \"choice\", \"object\": \"Real Betis\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-12-14T20:36:07.122Z",
+    "user": [
+      "sergio"
+    ],
+    "content_type": [
+      "polls",
+      "question"
+    ],
+    "object_id": "1",
+    "object_repr": "¿Cual es tu equipo favorito?",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-12-14T20:39:08.812Z",
+    "user": [
+      "sergio"
+    ],
+    "content_type": [
+      "polls",
+      "question"
+    ],
+    "object_id": "2",
+    "object_repr": "¿Qué género eres?",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"choice\", \"object\": \"Masculino\"}}, {\"added\": {\"name\": \"choice\", \"object\": \"Femenino\"}}, {\"added\": {\"name\": \"choice\", \"object\": \"No s\\u00e9\"}}]"
+  }
+}
+]
